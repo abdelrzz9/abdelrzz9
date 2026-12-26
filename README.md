@@ -63,7 +63,7 @@ const abdelrazak = Developer(
       <img src="https://img.shields.io/badge/Isar-FF6F00?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h3>✏️ Rynex</h3>
+      <h3>✏️ Draw </h3>
       Offline-first infinite canvas drawing app, inspired by Excalidraw, built for smooth cross-platform gestures.
       <br><br>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
